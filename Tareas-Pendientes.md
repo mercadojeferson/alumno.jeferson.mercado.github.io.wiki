@@ -1,0 +1,1 @@
+Antes de continuar hay que cambiar el nombre del paquete, actualmente se llama alumno.jeferson.mercado.github.io y el nombre correcto debe ser mercadojeferson.github.io 
